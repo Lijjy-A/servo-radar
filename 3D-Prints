@@ -1,0 +1,32 @@
+# 3D Printed Parts (Planned)
+
+> **Status: Planned, not built yet.** This page describes the 3D-printed parts I plan to add to the Servo Radar. Nothing here has been designed or printed yet.
+
+## Goal
+
+Replace the current loose or temporary mounting of the servo and sensor with a printed enclosure so the radar is sturdier, cleaner, and easier to aim.
+
+## Planned Parts
+
+| Part | Purpose | Status |
+|------|---------|--------|
+| Servo + sensor mount | Holds the sensor on the servo horn so it sweeps cleanly | Planned |
+| Base / enclosure | Holds the servo and microcontroller in one place | Planned |
+| [Optional: cable guide or lid] | [Why you want it] | Idea |
+
+## Design Notes
+
+- Software to use: [Fusion 360 / Tinkercad / other]
+- Printer and material: [e.g. PLA]
+- Things to check: sensor field of view should not be blocked, servo rotation should stay free, and the base should be stable during a sweep.
+
+## Next Steps
+
+- [ ] Measure the servo and sensor dimensions
+- [ ] Sketch the mount and base
+- [ ] Print a first test version
+- [ ] Add photos and the final STL files to this folder
+
+## Files
+
+STL files and photos will be added here once the parts are designed.
